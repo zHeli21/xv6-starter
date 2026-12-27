@@ -142,6 +142,7 @@ UPROGS=\
 	$U/_logstress\
 	$U/_forphan\
 	$U/_dorphan\
+	$U/_pingpong\
 	$U/_p1test\
 
 fs.img: mkfs/mkfs README $(UPROGS)
