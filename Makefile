@@ -145,7 +145,6 @@ UPROGS=\
 	$U/_pingpong\
 	$U/_p1test\
 
-
 fs.img: mkfs/mkfs README $(UPROGS)
 	mkfs/mkfs fs.img README $(UPROGS)
 
